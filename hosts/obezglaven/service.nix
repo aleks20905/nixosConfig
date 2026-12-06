@@ -5,7 +5,7 @@
 
     ../../services/ssh
 
-    # ../../services/factorio-headless
+    ../../services/factorio-headless
 
     ../../services/cloudeflared
 
@@ -16,8 +16,10 @@
 
     ../../services/playit-agent
 
+    ../../services/opencode
+
     # ../../services/minecraft
-    ../../services/minecraft/testsb4.nix
+    # ../../services/minecraft/testsb4.nix
 
   ];
 

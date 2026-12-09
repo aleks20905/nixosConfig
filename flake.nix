@@ -19,8 +19,8 @@
     oldNixpkgs.url = "github:nixos/nixpkgs/nixos-unstable"; # --lock;
     oldNixpkgs.inputs.nixpkgs.follows = "nixpkgs";
 
+    nix-minecraft.url = "github:aleks20905/nix-minecraft/add-fetchFTBModpack"; # --auto;
     # nix-minecraft.url = "github:Infinidoge/nix-minecraft"; # --auto;
-    nix-minecraft.url = "github:aleks20905/nix-minecraft/add-fetchFTBModpack";
     nix-minecraft.inputs.nixpkgs.follows = "nixpkgs";
 
     playit-nixos-module.url = "github:pedorich-n/playit-nixos-module"; # --auto;

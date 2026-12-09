@@ -3,7 +3,7 @@
 
   home.packages = with pkgs; [
 
-    # nvtop
-    nvtopPackages.amd
+    nvtop
+    # nvtopPackages.amd
   ];
 }

@@ -8,10 +8,10 @@
 
     # ../../homes/common/applications/browsers
     # ../../homes/common/applications/communications
-    ../../homes/common/applications/editors
+    ../../homes/common/applications/editors/nvim.nix
     # ../../homes/common/applications/media
-    # ../../homes/common/applications/utils
 
+    # ../../homes/common/applications/utils
     ../../homes/common/cli
     ../../homes/common/terminals/kitty.nix
   ];
